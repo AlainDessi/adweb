@@ -1,4 +1,5 @@
 <?php
+
 use PHPUnit\Framework\TestCase;
 
 class FilesTest extends TestCase
@@ -6,7 +7,7 @@ class FilesTest extends TestCase
     public function testFileInreadDir()
     {
         $files = \Core\Services\Files::readDir(__DIR__ . '/testfiles/');
-        $this->assertArraySubset(['0' => __DIR__ . '/testfiles/test.txt'], $files);
+        $this->assertSame(__DIR__ . '/testfiles/test.txt', $files[0] ?? null);
     }
 
     public function testCreateDirectory()
