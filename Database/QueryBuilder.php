@@ -206,7 +206,7 @@ class QueryBuilder
 
         /* Traitement LIMIT */
         $limit = '';
-        if (!empty($this->limit)) {
+        if ($this->limit !== null && $this->limit !== '') {
             $limit = ' LIMIT ' . $this->limit;
         }
 
