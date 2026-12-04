@@ -1,2 +1,30 @@
-vendor/*
-composer.lock
+# Composer
+/vendor/
+/composer.lock
+
+# PHPUnit
+/.phpunit.cache/
+/.phpunit.result.cache
+
+# Configuration locale
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.dist
+!.env.*.dist
+
+# Éditeurs et macOS
+.idea/
+.vscode/
+.DS_Store
+._*
+.AppleDouble/
+__MACOSX/
+*.swp
+*.swo
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.bak
